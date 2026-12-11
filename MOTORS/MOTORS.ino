@@ -14,8 +14,8 @@ void Frwd() {
   digitalWrite(A2, HIGH);
   digitalWrite(A3, LOW);
 
-  analogWrite(5, 200);
-  analogWrite(6,200);
+  analogWrite(5, 50);
+  analogWrite(6,50);
 }
 void Bkwd() {
   digitalWrite(A0, HIGH);
@@ -23,15 +23,22 @@ void Bkwd() {
   digitalWrite(A2, LOW);
   digitalWrite(A3, HIGH);
 
-  analogWrite(5, 200);
-  analogWrite(6,200);
+  analogWrite(5, 50);
+  analogWrite(6,50);
 }
+//void Left(deg){ this is to be made for turning with an input in degrees, still figuring out calculations
+  //short time=deg*
+  //digitalWrite(A0, HIGH);
+  //digitalWrite(A1, LOW);
+  //digitalWrite(A2, HIGH);
+  //digitalWrite(A3, LOW);
+//}
 
 void loop() {
   // put your main code here, to run repeatedly:
   Frwd();
   delay(500);
   Bkwd();
-  delay(500);
+  delay(100);
 
 }
